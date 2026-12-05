@@ -113,8 +113,12 @@ content:
     fields:
     - nazwa
     - karta.kierownik_ze_spisu
+    - kolejnosc
     primary: nazwa
-    sort: kolejnosc
+    sort: [kolejnosc]
+    default:
+      sort: kolejnosc
+      order: asc
   fields:
   - name: nazwa
     label: Pełna nazwa
@@ -321,7 +325,10 @@ content:
       - opublikowany
       - dodano
       primary: tytul
-      sort: tytul
+      sort: [tytul]
+      default:
+        sort: tytul
+        order: asc
     fields:
     - name: tytul
       label: Imię i nazwisko
@@ -483,7 +490,10 @@ content:
       - opublikowany
       - na_glownej
       primary: tytul
-      sort: kolejnosc
+      sort: [kolejnosc]
+      default:
+        sort: kolejnosc
+        order: asc
     fields:
     - name: tytul
       label: Tytuł
@@ -624,7 +634,10 @@ content:
       - opublikowany
       - na_glownej
       primary: tytul
-      sort: karta.rok
+      sort: [karta.rok]
+      default:
+        sort: karta.rok
+        order: asc
     fields:
     - name: tytul
       label: Tytuł
