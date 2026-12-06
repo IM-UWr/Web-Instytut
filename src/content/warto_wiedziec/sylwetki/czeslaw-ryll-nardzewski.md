@@ -1,6 +1,6 @@
 ---
 tytul: "Czesław Ryll-Nardzewski"
-opublikowany: true
+opublikowany: false
 lata: "1926–2015"
 podpis: "Matematyk wszechstronny: logika, analiza, miara, prawdopodobieństwo"
 podpis_en: "Versatile mathematician: logic, analysis, measure and probability"

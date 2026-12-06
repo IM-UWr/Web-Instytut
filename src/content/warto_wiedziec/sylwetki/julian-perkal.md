@@ -1,6 +1,6 @@
 ---
 tytul: "Julian Perkal"
-opublikowany: true
+opublikowany: false
 lata: "1913–1965"
 podpis: "Matematyk zastosowań, współtwórca taksonomii wrocławskiej"
 podpis_en: "Applied mathematician, co-creator of the Wrocław taxonomy"

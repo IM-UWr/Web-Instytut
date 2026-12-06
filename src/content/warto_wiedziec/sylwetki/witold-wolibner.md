@@ -1,6 +1,6 @@
 ---
 tytul: "Witold Wolibner"
-opublikowany: true
+opublikowany: false
 lata: "1902–1961"
 podpis: "Analityk i mechanik, autor twierdzenia o ruchu cieczy idealnej"
 podpis_en: "Analyst and specialist in mechanics, author of a theorem on the motion of an ideal fluid"

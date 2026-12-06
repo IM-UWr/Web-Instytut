@@ -1,6 +1,6 @@
 ---
 tytul: "Piotr Biler"
-opublikowany: true
+opublikowany: false
 lata: "ur. 1958"
 podpis: "Badacz nieliniowych równań ewolucji i modeli chemotaksji"
 podpis_en: "Researcher in nonlinear evolution equations and models of chemotaxis"

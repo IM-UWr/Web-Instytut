@@ -1,6 +1,6 @@
 ---
 tytul: "Marek Bożejko"
-opublikowany: true
+opublikowany: false
 lata: "ur. 1946"
 podpis: "Twórca wrocławskiej szkoły nieprzemiennej analizy harmonicznej"
 podpis_en: "Founder of the Wrocław school of noncommutative harmonic analysis"

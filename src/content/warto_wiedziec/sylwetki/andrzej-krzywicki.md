@@ -1,6 +1,6 @@
 ---
 tytul: "Andrzej Krzywicki"
-opublikowany: true
+opublikowany: false
 lata: "ur. 1928"
 podpis: "Pionier wrocławskich badań nad równaniami różniczkowymi"
 podpis_en: "Pioneer of differential equations research in Wrocław"

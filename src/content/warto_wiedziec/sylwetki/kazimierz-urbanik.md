@@ -1,6 +1,6 @@
 ---
 tytul: "Kazimierz Urbanik"
-opublikowany: true
+opublikowany: false
 lata: "1930–2005"
 podpis: "Probabilista, rektor Uniwersytetu, mistrz wrocławskiej probabilistyki"
 podpis_en: "Probabilist, Rector of the University, master of the Wrocław school of probability"

@@ -1,6 +1,6 @@
 ---
 tytul: "Stanisław Hartman"
-opublikowany: true
+opublikowany: false
 lata: "1914–1992"
 podpis: "Pionier analizy harmonicznej we Wrocławiu, nauczyciel i opozycjonista"
 podpis_en: "Pioneer of harmonic analysis in Wrocław, teacher and opposition activist"

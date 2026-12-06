@@ -1,6 +1,6 @@
 ---
 tytul: "Roman Duda"
-opublikowany: true
+opublikowany: false
 lata: "ur. 1935"
 podpis: "Topolog i historyk matematyki, rektor UWr w latach 1995–1999"
 podpis_en: "Topologist and historian of mathematics, Rector of the University of Wrocław in 1995–1999"

@@ -1,6 +1,6 @@
 ---
 tytul: "Władysław Narkiewicz"
-opublikowany: true
+opublikowany: false
 lata: "ur. 1936"
 podpis: "Specjalista od teorii liczb i historyk matematyki"
 podpis_en: "Number theorist and historian of mathematics"

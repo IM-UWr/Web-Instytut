@@ -1,6 +1,6 @@
 ---
 tytul: "Tomasz Rolski"
-opublikowany: true
+opublikowany: false
 lata: "ur. 1946"
 podpis: "Probabilista: teoria kolejek, ryzyka i matematyka ubezpieczeniowa"
 podpis_en: "Probabilist: queueing theory, risk theory and insurance mathematics"

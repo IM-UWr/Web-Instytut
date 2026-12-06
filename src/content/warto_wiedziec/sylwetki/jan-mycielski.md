@@ -1,6 +1,6 @@
 ---
 tytul: "Jan Mycielski"
-opublikowany: true
+opublikowany: false
 lata: "1932–2025"
 podpis: "Grafy, gry nieskończone i aksjomat determinacji"
 podpis_en: "Graphs, infinite games and the axiom of determinacy"

@@ -1,6 +1,6 @@
 ---
 tytul: "Andrzej Hulanicki"
-opublikowany: true
+opublikowany: false
 lata: "1933–2008"
 podpis: "Twórca wrocławskiej szkoły analizy harmonicznej, członek PAN"
 podpis_en: "Founder of the Wrocław school of harmonic analysis, member of the Polish Academy of Sciences"
