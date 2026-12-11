@@ -8,7 +8,7 @@ haslo_en: "Network, labs, software"
 tresc_en: |
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-  The Institute runs its own computer network, computer labs and the IM Home service portal. This page explains which account to use, how to work remotely on the lab computers and where to report problems.
+  The Mathematical Institute runs its own computer network, computer labs in rooms 410, 411, 416, 417 and 711, and the IM Home service portal. Active students and staff get an Institute network account. They use it to sign in on the lab computers and in IM Home, which gives remote access to the Institute computers in a web browser at any time. Alongside it there are Microsoft 365 accounts (University of Wrocław account: eduroam, Office) and Google accounts (@math.uni.wroc.pl address: Gmail, Drive, personal web pages). This page explains which account to use for which service, how to work remotely, how to connect to Wi-Fi and where to report problems.
 
   <!-- KAFELEK: szeroki pasek z jednym punktem. *Etykieta* **Tytuł**, pod nim zdanie opisu i lista usług (**Nazwa** — opis). Pierwsza linia z samym linkiem to przycisk, druga to link „… →”. -->
   :::kafelek
@@ -40,11 +40,25 @@ tresc_en: |
 
   ## Which account for what {#konta}
 
+  <!-- TABELA Z KLIKALNYMI WIERSZAMI: :::tabela{klikalne} … :::. Gdy pierwsza komórka wiersza to sam link, cały wiersz jest klikalny i prowadzi pod ten adres. Pod tabelą, w tym samym bloku, można dodać jedno pytanie: nagłówek ### i odpowiedź pod nim (akapity, lista). Strona pokazuje je jako ostatni, rozwijany wiersz tabeli. -->
+  :::tabela{klikalne}
+
   | Account | Used for | Login |
   | --- | --- | --- |
-  | Institute network account | lab computers (Linux and Windows) and the IM Home portal: LabGate, Liczydło, FileBrowser | Institute network login and password; IM Home also asks for a code from an authenticator app |
-  | University of Wrocław account (Microsoft 365) | eduroam, Microsoft 365, Azure for Students | `student_ID_number@uwr.edu.pl` (students), `firstname.lastname@uwr.edu.pl` (staff) |
-  | `@math.uni.wroc.pl` account (Google) | Gmail, Google Drive and personal web pages in Google Sites (staff and PhD students) | your `@math.uni.wroc.pl` address |
+  | [Institute network account](https://im-math.pl) | lab computers and the IM Home portal (LabGate, Liczydło, FileBrowser) | Institute network login and password, plus an authenticator code in IM Home |
+  | [University of Wrocław account (Microsoft 365)](https://www.microsoft365.com) | eduroam, Microsoft 365, Azure for Students | `student_ID_number@uwr.edu.pl` (students), `firstname.lastname@uwr.edu.pl` (staff) |
+  | [`@math.uni.wroc.pl` account (Google)](https://accounts.google.com) | Gmail, Google Drive, personal web pages (staff and PhD students) | your `@math.uni.wroc.pl` address |
+
+  ### Signed in to a personal Google or Microsoft account in your browser?
+
+  The links in the table open the account your browser is already signed in to, which may be a personal one. You can add your Institute or University account next to it:
+
+  - **Google:** click your profile picture or initial in the top right corner, choose “Add account” and sign in with your `@math.uni.wroc.pl` address.
+  - **Microsoft 365:** click your profile picture or initials in the top right corner and sign in to a second account with your `@uwr.edu.pl` address.
+
+  You switch between accounts in the same menu.
+
+  :::
 
   ## Licences and rules {#licencje-i-zasady}
 
@@ -76,7 +90,7 @@ format_tresci: jawne
 ---
 <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-Instytut ma własną sieć komputerową, pracownie i portal usług IM Home. Na tej stronie: którym kontem się logować, jak pracować zdalnie na komputerach z pracowni i gdzie zgłaszać problemy.
+Instytut Matematyczny ma własną sieć komputerową, pracownie komputerowe w salach 410, 411, 416, 417 i 711 oraz portal usług IM Home. Aktywni studenci i pracownicy dostają konto w sieci Instytutu: logują się nim na komputerach w pracowniach i w IM Home, przez który z komputerów Instytutu można korzystać zdalnie, w przeglądarce, o każdej porze. Obok niego działają konta Microsoft 365 (konto UWr: eduroam, pakiet Office) i Google (adres @math.uni.wroc.pl: Gmail, Drive, strony domowe). Na tej stronie: którym kontem logować się do której usługi, jak pracować zdalnie, jak połączyć się z Wi-Fi i gdzie zgłaszać problemy.
 
 <!-- KAFELEK: szeroki pasek z jednym punktem. *Etykieta* **Tytuł**, pod nim zdanie opisu i lista usług (**Nazwa** — opis). Pierwsza linia z samym linkiem to przycisk, druga to link „… →”. -->
 :::kafelek
@@ -108,11 +122,25 @@ Instytut ma własną sieć komputerową, pracownie i portal usług IM Home. Na t
 
 ## Które konto do czego {#konta}
 
+<!-- TABELA Z KLIKALNYMI WIERSZAMI: :::tabela{klikalne} … :::. Gdy pierwsza komórka wiersza to sam link, cały wiersz jest klikalny i prowadzi pod ten adres. Pod tabelą, w tym samym bloku, można dodać jedno pytanie: nagłówek ### i odpowiedź pod nim (akapity, lista). Strona pokazuje je jako ostatni, rozwijany wiersz tabeli. -->
+:::tabela{klikalne}
+
 | Konto | Do czego | Logowanie |
 | --- | --- | --- |
-| Konto w sieci Instytutu | komputery w pracowniach (Linux i Windows) i portal IM Home: LabGate, Liczydło, FileBrowser | login i hasło z sieci Instytutu; w IM Home dodatkowo kod z aplikacji uwierzytelniającej |
-| Konto uczelniane UWr (Microsoft 365) | eduroam, Microsoft 365, Azure for Students | `numer_indeksu@uwr.edu.pl` (studenci), `imie.nazwisko@uwr.edu.pl` (pracownicy) |
-| Konto `@math.uni.wroc.pl` (Google) | Gmail, Google Drive i strony domowe w Google Sites (pracownicy i doktoranci) | adres `@math.uni.wroc.pl` |
+| [Konto w sieci Instytutu](https://im-math.pl) | komputery w pracowniach i portal IM Home (LabGate, Liczydło, FileBrowser) | login i hasło z sieci Instytutu, a w IM Home dodatkowo kod z aplikacji |
+| [Konto uczelniane UWr (Microsoft 365)](https://www.microsoft365.com) | eduroam, Microsoft 365, Azure for Students | `numer_indeksu@uwr.edu.pl` (studenci), `imie.nazwisko@uwr.edu.pl` (pracownicy) |
+| [Konto `@math.uni.wroc.pl` (Google)](https://accounts.google.com) | Gmail, Google Drive, strony domowe (pracownicy i doktoranci) | adres `@math.uni.wroc.pl` |
+
+### Masz w przeglądarce prywatne konto Google albo Microsoft?
+
+Linki z tabeli otwierają konto, na które przeglądarka jest już zalogowana, czyli czasem prywatne. Konto Instytutu lub uczelni można dodać obok prywatnego:
+
+- **Google:** kliknąć zdjęcie profilowe lub inicjał w prawym górnym rogu, wybrać „Dodaj konto” i zalogować się adresem `@math.uni.wroc.pl`.
+- **Microsoft 365:** kliknąć zdjęcie profilowe lub inicjały w prawym górnym rogu i zalogować się na drugie konto adresem `@uwr.edu.pl`.
+
+Między kontami przełącza się w tym samym menu.
+
+:::
 
 ## Licencje i zasady {#licencje-i-zasady}
 
