@@ -14,7 +14,6 @@ tresc_en: |
   :::pary
 
   - **IM Home portal:** [im-math.pl](https://im-math.pl) — one sign-on (SSO) for LabGate and the other Institute services.
-  - **LabGate directly:** [labgate.im-math.pl](https://labgate.im-math.pl)
   - **Account:** your Institute network login and password (the same as on the lab computers).
   - **Second factor (MFA):** a one-time code from an authenticator app (TOTP) on your phone.
 
@@ -60,7 +59,6 @@ format_tresci: jawne
 :::pary
 
 - **Portal IM Home:** [im-math.pl](https://im-math.pl) — jedno logowanie (SSO) do LabGate i pozostałych usług Instytutu.
-- **LabGate bezpośrednio:** [labgate.im-math.pl](https://labgate.im-math.pl)
 - **Konto:** login i hasło z sieci Instytutu (te same co na komputerach w pracowniach).
 - **Drugi składnik (MFA):** jednorazowy kod z aplikacji uwierzytelniającej (TOTP) w telefonie.
 

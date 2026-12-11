@@ -8,9 +8,21 @@ haslo_en: "Network, labs, software"
 tresc_en: |
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-  The computer network and labs are run by the Computer Laboratory ([staff directory](/pracownicy#zp-administracja)). Technical matters: [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) or room 402.
+  <!-- KONTAKT: osoby wybiera się w polu „Osoby ze spisu (kontakt)”; funkcja, e-mail, telefon i pokój są ze spisu pracowników. -->
+  ::kontakt
 
-  The Institute's online services, including remote access to the labs, are available through the **IM Home** service portal: [im-math.pl](https://im-math.pl).
+  Technical matters: [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) or room 402.
+
+  <!-- KAFELEK: jeden wyróżniony kafelek na środku. Jeden punkt: **Tytuł**, pod nim opis i w osobnej linii link (przycisk). -->
+  :::kafelek
+
+  - **IM Home**
+
+    The Institute's service portal, including remote access to the labs.
+
+    [im-math.pl](https://im-math.pl)
+
+  :::
 
   ## Which account for what {#konta}
 
@@ -41,15 +53,29 @@ tresc_en: |
   - [Network and lab regulations](/instytut/infrastruktura-informatyczna/regulamin) — rules for using accounts, the network and the labs.
 
   :::
+osoby_ze_spisu:
+  - "_cms/pracownicy/dominik-burszowski.yml"
 opublikowany: true
 pasek_boczny: brak
 format_tresci: jawne
 ---
 <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-Siecią i pracowniami komputerowymi opiekuje się Laboratorium komputerowe ([spis pracowników](/pracownicy#zp-administracja)). Sprawy techniczne można zgłaszać na adres [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) lub w pokoju 402.
+<!-- KONTAKT: osoby wybiera się w polu „Osoby ze spisu (kontakt)”; funkcja, e-mail, telefon i pokój są ze spisu pracowników. -->
+::kontakt
 
-Usługi Instytutu, w tym zdalny dostęp do pracowni, są dostępne przez portal usług **IM Home**: [im-math.pl](https://im-math.pl).
+Sprawy techniczne można zgłaszać na adres [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) lub w pokoju 402.
+
+<!-- KAFELEK: jeden wyróżniony kafelek na środku. Jeden punkt: **Tytuł**, pod nim opis i w osobnej linii link (przycisk). -->
+:::kafelek
+
+- **IM Home**
+
+  Portal usług Instytutu, w tym zdalnego dostępu do pracowni.
+
+  [im-math.pl](https://im-math.pl)
+
+:::
 
 ## Które konto do czego {#konta}
 
