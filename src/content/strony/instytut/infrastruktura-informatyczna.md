@@ -45,7 +45,7 @@ tresc_en: |
 
   | Account | Used for | Login |
   | --- | --- | --- |
-  | [Institute network account](https://im-math.pl) | lab computers and the IM Home portal (LabGate, Liczydło, FileBrowser) | Institute network login and password, plus an authenticator code in IM Home |
+  | [Institute network account](https://im-math.pl) | lab computers and the IM Home portal | Institute network login and password, plus an authenticator code in IM Home |
   | [University of Wrocław account (Microsoft 365)](https://www.microsoft365.com) | eduroam, Microsoft 365, Azure for Students | `student_ID_number@uwr.edu.pl` (students), `firstname.lastname@uwr.edu.pl` (staff) |
   | [`@math.uni.wroc.pl` account (Google)](https://accounts.google.com) | Gmail, Google Drive, personal web pages (staff and PhD students) | your `@math.uni.wroc.pl` address |
 
