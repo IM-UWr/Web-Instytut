@@ -18,7 +18,7 @@ tresc_en: |
   | --- | --- | --- |
   | Institute network account | lab computers (Linux and Windows), LabGate and the IM Home portal | Institute network login and password; LabGate and IM Home also ask for a code from an authenticator app |
   | University of Wrocław account (Microsoft 365) | eduroam, Microsoft 365, Azure for Students | `student_ID_number@uwr.edu.pl` (students), `firstname.lastname@uwr.edu.pl` (staff) |
-  | `@math.uni.wroc.pl` account (Google) | personal web pages in Google Sites (staff and PhD students) | your `@math.uni.wroc.pl` address |
+  | `@math.uni.wroc.pl` account (Google) | Gmail, Google Drive and personal web pages in Google Sites (staff and PhD students) | your `@math.uni.wroc.pl` address |
 
   ## Access and labs {#dostęp-i-pracownie}
 
@@ -57,7 +57,7 @@ Usługi Instytutu, w tym zdalny dostęp do pracowni, są dostępne przez portal 
 | --- | --- | --- |
 | Konto w sieci Instytutu | komputery w pracowniach (Linux i Windows), LabGate i portal IM Home | login i hasło z sieci Instytutu; w LabGate i IM Home dodatkowo kod z aplikacji uwierzytelniającej |
 | Konto uczelniane UWr (Microsoft 365) | eduroam, Microsoft 365, Azure for Students | `numer_indeksu@uwr.edu.pl` (studenci), `imie.nazwisko@uwr.edu.pl` (pracownicy) |
-| Konto `@math.uni.wroc.pl` (Google) | strony domowe w Google Sites (pracownicy i doktoranci) | adres `@math.uni.wroc.pl` |
+| Konto `@math.uni.wroc.pl` (Google) | Gmail, Google Drive i strony domowe w Google Sites (pracownicy i doktoranci) | adres `@math.uni.wroc.pl` |
 
 ## Dostęp i pracownie {#dostęp-i-pracownie}
 
