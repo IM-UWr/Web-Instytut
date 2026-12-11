@@ -1,54 +1,82 @@
 ---
 tytul: "Infrastruktura informatyczna"
-opis: "Sieć komputerowa, pracownie i oprogramowanie w Instytucie."
+opis: "Zdalny dostęp LabGate, pracownie komputerowe, Wi-Fi eduroam, licencje i regulamin sieci w Instytucie Matematycznym UWr."
 tytul_en: "IT infrastructure"
-opis_en: "Computer network, labs and software at the Institute."
+opis_en: "LabGate remote access, computer labs, eduroam Wi-Fi, software licences and network regulations at the Mathematical Institute."
 haslo: "Sieć, pracownie, programy"
 haslo_en: "Network, labs, software"
 tresc_en: |
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-  Computer network and laboratories are run by the Institute computer lab ([staff directory](/pracownicy)). Contact the network administrators at [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) or in room 402.
+  The computer network and labs are run by the Computer Laboratory ([staff directory](/pracownicy#zp-administracja)). Technical matters: [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) or room 402.
 
-  ## Computer network {#sieć-komputerowa}
+  The Institute's online services, including remote access to the labs, are available through the **IM Home** service portal: [im-math.pl](https://im-math.pl).
 
-  - [Local network regulations](/instytut/infrastruktura-informatyczna/regulamin-sieci) — rules for using the network and the computer laboratory.
-  - [Computer network for staff and PhD students](/instytut/infrastruktura-informatyczna/siec-dla-pracownikow-i-doktorantow) — administrators, personal web pages, VPN.
-  - [Student network and computer labs](/instytut/infrastruktura-informatyczna/siec-studencka) — student accounts, VPN for students.
-  - [Wireless network access](/instytut/infrastruktura-informatyczna/siec-bezprzewodowa) — eduroam and the guest network.
+  ## Which account for what {#konta}
 
-  ## Computer labs {#pracownie-komputerowe}
+  | Account | Used for | Login |
+  | --- | --- | --- |
+  | Institute network account | lab computers (Linux and Windows), LabGate and the IM Home portal | Institute network login and password; LabGate and IM Home also ask for a code from an authenticator app |
+  | University of Wrocław account (Microsoft 365) | eduroam, Microsoft 365, Azure for Students | `student_ID_number@uwr.edu.pl` (students), `firstname.lastname@uwr.edu.pl` (staff) |
+  | `@math.uni.wroc.pl` account (Google) | personal web pages in Google Sites (staff and PhD students) | your `@math.uni.wroc.pl` address |
 
-  - [Computer lab opening hours](/instytut/infrastruktura-informatyczna/godziny-otwarcia-laboratorium) — where the labs are and when they are open.
-  - [Software in the computer labs](/instytut/infrastruktura-informatyczna/programy-w-pracowniach) — operating systems and installed programs.
-  - [Interactive whiteboard](/instytut/infrastruktura-informatyczna/tablica-interaktywna) — working with the whiteboard in lab 416.
+  ## Access and labs {#dostęp-i-pracownie}
 
-  ## Software {#oprogramowanie}
+  <!-- Każdy punkt listy zawiera odnośnik; opis po „—”. -->
+  :::linki
 
-  - [Software available to students and staff](/instytut/infrastruktura-informatyczna/programy-dla-studentow-i-pracownikow) — MS Office 365, Microsoft programs, STATISTICA, KNOPPIX.
-  - [FriCAS](http://axiom-wiki.newsynthesis.org/) — project website (FriCAS is available on the Linux computers in the labs).
+  - [Remote access (LabGate)](/instytut/infrastruktura-informatyczna/labgate) — log in to lab computers from a web browser, 24/7.
+  - [Computer labs](/instytut/infrastruktura-informatyczna/pracownie) — rooms 410, 411, 416, 417 and 711, operating systems and software.
+  - [Wi-Fi (eduroam)](/instytut/infrastruktura-informatyczna/eduroam) — wireless network login and device setup.
+  - [For staff and PhD students](/instytut/infrastruktura-informatyczna/dla-pracownikow) — personal web pages, remote access, equipment setup.
+
+  :::
+
+  ## Licences and rules {#licencje-i-zasady}
+
+  <!-- Każdy punkt listy zawiera odnośnik; opis po „—”. -->
+  :::linki
+
+  - [University software licences](/instytut/infrastruktura-informatyczna/licencje) — Microsoft 365 and Azure for Students for University of Wrocław students and staff.
+  - [Network and lab regulations](/instytut/infrastruktura-informatyczna/regulamin) — rules for using accounts, the network and the labs.
+
+  :::
 opublikowany: true
 pasek_boczny: brak
 format_tresci: jawne
 ---
 <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-Siecią i pracowniami komputerowymi opiekuje się Laboratorium komputerowe ([kontakt w spisie pracowników](/pracownicy)). Z administratorami sieci można się skontaktować, pisząc na adres [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl), lub w pokoju 402.
+Siecią i pracowniami komputerowymi opiekuje się Laboratorium komputerowe ([spis pracowników](/pracownicy#zp-administracja)). Sprawy techniczne można zgłaszać na adres [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) lub w pokoju 402.
 
-## Sieć komputerowa {#sieć-komputerowa}
+Usługi Instytutu, w tym zdalny dostęp do pracowni, są dostępne przez portal usług **IM Home**: [im-math.pl](https://im-math.pl).
 
-- [Regulamin lokalnej sieci komputerowej](/instytut/infrastruktura-informatyczna/regulamin-sieci) — zasady korzystania z sieci i laboratorium komputerowego.
-- [Sieć komputerowa dla pracowników i doktorantów](/instytut/infrastruktura-informatyczna/siec-dla-pracownikow-i-doktorantow) — administratorzy, strony domowe WWW, VPN.
-- [Sieć studencka i laboratoria komputerowe](/instytut/infrastruktura-informatyczna/siec-studencka) — konta studenckie, VPN dla studentów.
-- [Dostęp do sieci bezprzewodowej](/instytut/infrastruktura-informatyczna/siec-bezprzewodowa) — eduroam i sieć dla gości.
+## Które konto do czego {#konta}
 
-## Pracownie komputerowe {#pracownie-komputerowe}
+| Konto | Do czego | Logowanie |
+| --- | --- | --- |
+| Konto w sieci Instytutu | komputery w pracowniach (Linux i Windows), LabGate i portal IM Home | login i hasło z sieci Instytutu; w LabGate i IM Home dodatkowo kod z aplikacji uwierzytelniającej |
+| Konto uczelniane UWr (Microsoft 365) | eduroam, Microsoft 365, Azure for Students | `numer_indeksu@uwr.edu.pl` (studenci), `imie.nazwisko@uwr.edu.pl` (pracownicy) |
+| Konto `@math.uni.wroc.pl` (Google) | strony domowe w Google Sites (pracownicy i doktoranci) | adres `@math.uni.wroc.pl` |
 
-- [Godziny otwarcia pracowni komputerowych](/instytut/infrastruktura-informatyczna/godziny-otwarcia-laboratorium) — gdzie są pracownie i kiedy są czynne.
-- [Programy dostępne w pracowniach komputerowych](/instytut/infrastruktura-informatyczna/programy-w-pracowniach) — systemy operacyjne i zainstalowane programy.
-- [Tablica interaktywna](/instytut/infrastruktura-informatyczna/tablica-interaktywna) — praca z tablicą w laboratorium 416.
+## Dostęp i pracownie {#dostęp-i-pracownie}
 
-## Oprogramowanie {#oprogramowanie}
+<!-- Każdy punkt listy zawiera odnośnik; opis po „—”. -->
+:::linki
 
-- [Programy dostępne dla studentów i pracowników](/instytut/infrastruktura-informatyczna/programy-dla-studentow-i-pracownikow) — MS Office 365, programy Microsoft, STATISTICA, KNOPPIX.
-- [FriCAS](http://axiom-wiki.newsynthesis.org/) — strona projektu (program dostępny na komputerach z systemem Linux w pracowniach).
+- [Zdalny dostęp (LabGate)](/instytut/infrastruktura-informatyczna/labgate) — logowanie do komputerów w pracowniach przez przeglądarkę, całą dobę.
+- [Pracownie komputerowe](/instytut/infrastruktura-informatyczna/pracownie) — sale 410, 411, 416, 417 i 711, systemy operacyjne i oprogramowanie.
+- [Wi-Fi (eduroam)](/instytut/infrastruktura-informatyczna/eduroam) — logowanie do sieci bezprzewodowej i konfiguracja urządzeń.
+- [Dla pracowników i doktorantów](/instytut/infrastruktura-informatyczna/dla-pracownikow) — strony domowe WWW, dostęp zdalny, konfiguracja sprzętu.
+
+:::
+
+## Licencje i zasady {#licencje-i-zasady}
+
+<!-- Każdy punkt listy zawiera odnośnik; opis po „—”. -->
+:::linki
+
+- [Licencje uczelniane](/instytut/infrastruktura-informatyczna/licencje) — Microsoft 365 i Azure for Students dla studentów i pracowników UWr.
+- [Regulamin sieci i laboratoriów](/instytut/infrastruktura-informatyczna/regulamin) — zasady korzystania z kont, sieci i pracowni.
+
+:::
