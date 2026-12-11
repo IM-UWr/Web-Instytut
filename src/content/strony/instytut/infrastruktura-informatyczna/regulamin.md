@@ -27,8 +27,6 @@ tresc_en: |
   4. After finishing work at a workstation, the user must log out. Data saved locally in temporary folders may be deleted automatically.
   5. Equipment or network failures must be reported promptly to [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) or in room 402.
   6. The user is financially liable for damage to equipment resulting from its improper use.
-
-  [← IT infrastructure](/instytut/infrastruktura-informatyczna)
 opublikowany: true
 pasek_boczny: brak
 format_tresci: jawne
@@ -56,5 +54,3 @@ Każdego użytkownika sieci komputerowej i pracowni komputerowych Instytutu Mate
 4. Po zakończeniu pracy na stanowisku należy się wylogować. Dane zapisane lokalnie w katalogach tymczasowych mogą zostać automatycznie usunięte.
 5. Zauważone awarie sprzętu lub sieci należy niezwłocznie zgłosić pod adresem [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) lub w pokoju 402.
 6. Użytkownik odpowiada materialnie za zniszczenia sprzętu wynikłe z jego niewłaściwego użytkowania.
-
-[← Infrastruktura informatyczna](/instytut/infrastruktura-informatyczna)

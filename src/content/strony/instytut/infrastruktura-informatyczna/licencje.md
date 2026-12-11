@@ -19,8 +19,6 @@ tresc_en: |
   - Offer details: [azure.microsoft.com/free/students](https://azure.microsoft.com/free/students/)
   - Software downloads: Education Hub in the [Azure portal](https://portal.azure.com)
   - Sign in with your university account (`@uwr.edu.pl`).
-
-  [← IT infrastructure](/instytut/infrastruktura-informatyczna)
 opublikowany: true
 pasek_boczny: brak
 format_tresci: jawne
@@ -40,5 +38,3 @@ Oprogramowanie Microsoft dla studentów było dotąd dostępne w programie Azure
 - Opis oferty: [azure.microsoft.com/free/students](https://azure.microsoft.com/free/students/)
 - Pobieranie oprogramowania: Education Hub w [portalu Azure](https://portal.azure.com)
 - Logowanie kontem uczelnianym (`@uwr.edu.pl`).
-
-[← Infrastruktura informatyczna](/instytut/infrastruktura-informatyczna)

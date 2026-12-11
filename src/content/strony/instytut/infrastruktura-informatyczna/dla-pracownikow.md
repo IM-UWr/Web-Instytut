@@ -23,8 +23,6 @@ tresc_en: |
   ## Remote access {#dostęp-zdalny}
 
   You can connect to the lab workstations through the [IM Home](/instytut/infrastruktura-informatyczna/im-home) portal: in a web browser, with single sign-on and multi-factor authentication. For access to the staff network from outside the Institute or an individual VPN setup, write from your university address to [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl).
-
-  [← IT infrastructure](/instytut/infrastruktura-informatyczna)
 opublikowany: true
 pasek_boczny: brak
 format_tresci: jawne
@@ -48,5 +46,3 @@ Pliki klasycznej strony statycznej na serwerze Instytutu przesyła się szyfrowa
 ## Dostęp zdalny {#dostęp-zdalny}
 
 Ze stanowiskami w pracowniach można się łączyć przez portal [IM Home](/instytut/infrastruktura-informatyczna/im-home): w przeglądarce, z logowaniem SSO i uwierzytelnianiem dwuskładnikowym. W sprawie dostępu do sieci pracowniczej spoza Instytutu lub indywidualnej konfiguracji VPN należy napisać z adresu uczelnianego na adres [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl).
-
-[← Infrastruktura informatyczna](/instytut/infrastruktura-informatyczna)

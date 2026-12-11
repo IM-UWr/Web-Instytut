@@ -26,8 +26,6 @@ tresc_en: |
   - **Linux:** download the installer from [cat.eduroam.org](https://cat.eduroam.org) and run it in a terminal with `python3 <file_name>.py`.
 
   <!-- DO POTWIERDZENIA: czy działa sieć „matematyka” dla gości Instytutu (opisana w poprzedniej wersji strony). -->
-
-  [← IT infrastructure](/instytut/infrastruktura-informatyczna)
 opublikowany: true
 pasek_boczny: brak
 format_tresci: jawne
@@ -54,5 +52,3 @@ format_tresci: jawne
 - **Linux:** instalator pobrany ze strony [cat.eduroam.org](https://cat.eduroam.org) uruchamia się w terminalu poleceniem `python3 <nazwa_pliku>.py`.
 
 <!-- DO POTWIERDZENIA: czy działa sieć „matematyka” dla gości Instytutu (opisana w poprzedniej wersji strony). -->
-
-[← Infrastruktura informatyczna](/instytut/infrastruktura-informatyczna)

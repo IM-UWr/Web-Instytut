@@ -37,8 +37,6 @@ tresc_en: |
   Teachers who need particular programs or versions for their classes can request them at [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) or in room 402.
 
   *As of December 2026.*
-
-  [← IT infrastructure](/instytut/infrastruktura-informatyczna)
 opublikowany: true
 pasek_boczny: brak
 format_tresci: jawne
@@ -76,5 +74,3 @@ W systemie Windows jest pakiet biurowy **Microsoft 365**. **Maple**, **MATLAB** 
 Prowadzący, którzy potrzebują konkretnych programów lub wersji na zajęcia, mogą zgłosić to na adres [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) lub w pokoju 402.
 
 *Stan na grudzień 2026 r.*
-
-[← Infrastruktura informatyczna](/instytut/infrastruktura-informatyczna)

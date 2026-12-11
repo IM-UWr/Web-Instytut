@@ -56,8 +56,6 @@ tresc_en: |
   ## Login problems {#problemy}
 
   If you have problems with your account or with logging in, write from your university address (`@uwr.edu.pl` or `@math.uni.wroc.pl`) to [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) or come to room 402.
-
-  [← IT infrastructure](/instytut/infrastruktura-informatyczna)
 opublikowany: true
 pasek_boczny: brak
 format_tresci: jawne
@@ -114,5 +112,3 @@ Prowadzący zajęcia w pracowniach mogą uzyskać konto lub uprawnienia, pisząc
 ## Problemy z logowaniem {#problemy}
 
 W razie problemów z kontem lub logowaniem należy napisać z adresu uczelnianego (`@uwr.edu.pl` lub `@math.uni.wroc.pl`) na [admin@math.uni.wroc.pl](mailto:admin@math.uni.wroc.pl) albo zgłosić się do pokoju 402.
-
-[← Infrastruktura informatyczna](/instytut/infrastruktura-informatyczna)
