@@ -1,19 +1,19 @@
 ---
-tytul: "Zdalny dostęp (LabGate)"
-opis: "LabGate: zdalny dostęp do komputerów w pracowniach Instytutu przez przeglądarkę, całą dobę, z logowaniem SSO w portalu IM Home."
-tytul_en: "Remote access (LabGate)"
-opis_en: "LabGate: browser-based remote access to the Institute lab computers, 24/7, with single sign-on through the IM Home portal."
+tytul: "IM Home — zdalny dostęp"
+opis: "IM Home: portal usług Instytutu Matematycznego UWr z jednym logowaniem do LabGate (zdalny pulpit w pracowniach), klastra Liczydło i FileBrowsera."
+tytul_en: "IM Home — remote access"
+opis_en: "IM Home: the Mathematical Institute service portal with one sign-in for LabGate (remote desktop in the labs), the Liczydło cluster and FileBrowser."
 tresc_en: |
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-  **LabGate** lets you connect to the computers in the Institute labs at any time of day or night. The remote desktop opens in your web browser: you do not need a VPN client or the IP addresses of the workstations. LabGate is the way to work on the Institute computers outside classes.
+  **IM Home** is the Institute service portal: one sign-in gives access to LabGate, Liczydło and FileBrowser. Outside classes, you use the Institute computers remotely through IM Home.
 
   ## Logging in {#logowanie}
 
   <!-- PARY: etykieta w lewej kolumnie, treść obok. -->
   :::pary
 
-  - **IM Home portal:** [im-math.pl](https://im-math.pl) — one sign-on (SSO) for LabGate and the other Institute services.
+  - **Address:** [im-math.pl](https://im-math.pl)
   - **Account:** your Institute network login and password (the same as on the lab computers).
   - **Second factor (MFA):** a one-time code from an authenticator app (TOTP) on your phone.
 
@@ -21,7 +21,20 @@ tresc_en: |
 
   <!-- DO POTWIERDZENIA: jaką aplikację TOTP polecić i jak wygląda pierwsze logowanie (konfiguracja MFA). -->
 
-  ## Working in a session {#sesja}
+  ## Services {#usługi}
+
+  <!-- PARY: etykieta w lewej kolumnie, treść obok. -->
+  :::pary
+
+  - **LabGate:** remote desktop of the lab computers, 24/7.
+  - **Liczydło:** computing cluster.
+  - **FileBrowser:** files in your home directory on the cluster.
+
+  :::
+
+  <!-- DO POTWIERDZENIA: kto ma dostęp do Liczydła i FileBrowsera (wszyscy studenci czy tylko pracownicy i doktoranci). -->
+
+  ## Working in LabGate {#sesja}
 
   After logging in, choose a free workstation in one of the labs. Its graphical desktop opens in the browser.
 
@@ -51,14 +64,14 @@ format_tresci: jawne
 ---
 <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-**LabGate** umożliwia łączenie się z komputerami w pracowniach Instytutu przez całą dobę. Zdalny pulpit otwiera się w przeglądarce: nie trzeba instalować klienta VPN ani znać adresów IP stanowisk. LabGate służy do pracy na komputerach Instytutu poza zajęciami.
+**IM Home** to portal usług Instytutu: jedno logowanie daje dostęp do LabGate, Liczydła i FileBrowsera. Z komputerów Instytutu poza zajęciami korzysta się zdalnie przez IM Home.
 
 ## Logowanie {#logowanie}
 
 <!-- PARY: etykieta w lewej kolumnie, treść obok. -->
 :::pary
 
-- **Portal IM Home:** [im-math.pl](https://im-math.pl) — jedno logowanie (SSO) do LabGate i pozostałych usług Instytutu.
+- **Adres:** [im-math.pl](https://im-math.pl)
 - **Konto:** login i hasło z sieci Instytutu (te same co na komputerach w pracowniach).
 - **Drugi składnik (MFA):** jednorazowy kod z aplikacji uwierzytelniającej (TOTP) w telefonie.
 
@@ -66,7 +79,20 @@ format_tresci: jawne
 
 <!-- DO POTWIERDZENIA: jaką aplikację TOTP polecić i jak wygląda pierwsze logowanie (konfiguracja MFA). -->
 
-## Praca w sesji {#sesja}
+## Usługi {#usługi}
+
+<!-- PARY: etykieta w lewej kolumnie, treść obok. -->
+:::pary
+
+- **LabGate:** zdalny pulpit komputerów w pracowniach, całą dobę.
+- **Liczydło:** klaster obliczeniowy.
+- **FileBrowser:** pliki w katalogu domowym na klastrze.
+
+:::
+
+<!-- DO POTWIERDZENIA: kto ma dostęp do Liczydła i FileBrowsera (wszyscy studenci czy tylko pracownicy i doktoranci). -->
+
+## Praca w LabGate {#sesja}
 
 Po zalogowaniu wybiera się wolne stanowisko w jednej z pracowni. Jego pulpit graficzny otwiera się w przeglądarce.
 

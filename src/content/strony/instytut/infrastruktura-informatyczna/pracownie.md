@@ -6,7 +6,7 @@ opis_en: "The Institute computer labs (rooms 410, 411, 416, 417 and 711): operat
 tresc_en: |
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-  The Mathematical Institute has computer labs in rooms **410, 411, 416, 417** and **711**. The labs are used for classes and are not opened for individual work outside classes. For individual work, use [LabGate remote access](/instytut/infrastruktura-informatyczna/labgate), available 24/7.
+  The Mathematical Institute has computer labs in rooms **410, 411, 416, 417** and **711**. The labs are used for classes and are not opened for individual work outside classes. For individual work, use [remote access through IM Home](/instytut/infrastruktura-informatyczna/im-home), available 24/7.
 
   <!-- DO POTWIERDZENIA: czy Laboratorium 6 w Instytucie Informatyki jest nadal dostępne dla studentów matematyki (poprzednia wersja strony je wymieniała). -->
 
@@ -45,7 +45,7 @@ format_tresci: jawne
 ---
 <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
-Instytut Matematyczny ma pracownie komputerowe w salach **410, 411, 416, 417** i **711**. Pracownie służą do zajęć dydaktycznych i poza zajęciami nie są otwierane do pracy własnej. Do samodzielnej pracy służy [zdalny dostęp LabGate](/instytut/infrastruktura-informatyczna/labgate), czynny całą dobę.
+Instytut Matematyczny ma pracownie komputerowe w salach **410, 411, 416, 417** i **711**. Pracownie służą do zajęć dydaktycznych i poza zajęciami nie są otwierane do pracy własnej. Do samodzielnej pracy służy [zdalny dostęp przez IM Home](/instytut/infrastruktura-informatyczna/im-home), czynny całą dobę.
 
 <!-- DO POTWIERDZENIA: czy Laboratorium 6 w Instytucie Informatyki jest nadal dostępne dla studentów matematyki (poprzednia wersja strony je wymieniała). -->
 
