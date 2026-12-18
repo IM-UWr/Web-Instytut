@@ -28,7 +28,7 @@ tresc_en: >
 
   - *Remote access and Institute services* **IM Home**
 
-    One sign-in with your Institute account (plus an authenticator code) for all services:
+    One sign-in with your Institute account for all services:
 
     - **LabGate** — remote desktop in the labs
     - **Liczydło** — computing cluster
@@ -91,24 +91,6 @@ tresc_en: >
   | [`@math.uni.wroc.pl` account (Google)](https://accounts.google.com) | Gmail,
   Google Drive, personal web pages (staff and PhD students) | your
   `@math.uni.wroc.pl` address |
-
-
-  ### Signed in to a personal Google or Microsoft account in your browser?
-
-
-  The links in the table open the account your browser is already signed in to,
-  which may be a personal one. You can add your Institute or University account
-  next to it:
-
-
-  - **Google:** click your profile picture or initial in the top right corner,
-  choose “Add account” and sign in with your `@math.uni.wroc.pl` address.
-
-  - **Microsoft 365:** click your profile picture or initials in the top right
-  corner and sign in to a second account with your `@uwr.edu.pl` address.
-
-
-  You switch between accounts in the same menu.
 
 
   :::
