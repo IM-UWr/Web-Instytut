@@ -66,20 +66,6 @@ tresc_en: >
   desktop opens in the browser.
 
 
-  - **Uploading files:** drag a file onto the browser window. It will appear in
-  the `~/LabGate/GUACFS` folder on the lab computer.
-
-  - **Downloading files:** move the file to `~/LabGate/GUACFS/Download` on the
-  lab computer.
-
-  - **Full keyboard:** to use shortcuts such as Alt+Tab or the Windows key on
-  the remote computer, open the side menu with Ctrl+Alt+Shift, click your user
-  name in the top right corner and choose full screen.
-
-  - **Logging out:** log out inside the remote system. Closing the browser tab
-  leaves the session running and blocks the workstation for other users.
-
-
   The system is monitored and sessions are recorded. Using it means accepting
   the [network and lab
   regulations](/instytut/infrastruktura-informatyczna/regulamin).
