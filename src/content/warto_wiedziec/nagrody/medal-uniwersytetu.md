@@ -118,4 +118,5 @@ medal otrzymał profesor Piotr Biler.
 - **2026** prof. [Tomasz Rolski](/instytut/warto-wiedziec/tomasz-rolski) — [aktualność](/aktualnosci/2026-11-13-medale-uniwersytetu-dla-profesorow-bozejki-i-rolskiego)
 - **2025** prof. [Piotr Biler](/instytut/warto-wiedziec/piotr-biler) — [aktualność](/aktualnosci/2026-12-20-medal-uniwersytetu-wrocławskiego/)
 
+
 :::
