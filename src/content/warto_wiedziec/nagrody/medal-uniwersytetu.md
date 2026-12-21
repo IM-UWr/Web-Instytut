@@ -40,7 +40,7 @@ tresc_en: >-
   Polish)](/pliki/aktualnosci/tomaszrolskinotabiograficzna.pdf) — prepared for
   the presentation of the medal (2026)
 
-  - -  [Biographical note of Prof. Piotr
+  - [Biographical note of Prof. Piotr
   Biler](/pliki/aktualnosci/piotr-biler-nota-biograficzna-medal-uwr-2025.pdf) —
   prepared for the presentation of the medal (2025)
 
