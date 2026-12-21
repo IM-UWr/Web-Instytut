@@ -40,6 +40,10 @@ tresc_en: >-
   Polish)](/pliki/aktualnosci/tomaszrolskinotabiograficzna.pdf) — prepared for
   the presentation of the medal (2026)
 
+  - -  [Biographical note of Prof. Piotr
+  Biler](/pliki/aktualnosci/piotr-biler-nota-biograficzna-medal-uwr-2025.pdf) —
+  prepared for the presentation of the medal (2025)
+
 
   :::
 
@@ -60,6 +64,9 @@ tresc_en: >-
   - **2026** Prof. [Tomasz Rolski](/instytut/warto-wiedziec/tomasz-rolski) —
   [news](/aktualnosci/2026-11-13-medale-uniwersytetu-dla-profesorow-bozejki-i-rolskiego)
 
+  - **2025** Prof. [Piotr Biler](/instytut/warto-wiedziec/piotr-biler) —
+  [news](/aktualnosci/2026-12-20-medal-uniwersytetu-wrocławskiego/)
+
 
   :::
 format_tresci: jawne
@@ -67,11 +74,12 @@ kolejnosc: 30
 karta:
   zajawka: >-
     Medal przyznawany przez Senat w uznaniu szczególnych zasług dla
-    Uniwersytetu. Otrzymali go profesorowie Marek Bożejko i Tomasz Rolski.
+    Uniwersytetu. Otrzymali go profesorowie Piotr Biler, Marek Bożejko i Tomasz
+    Rolski.
   zajawka_en: >-
     Awarded by the University Senate in recognition of exceptional services to
-    the University. It has been awarded to Prof. Marek Bożejko and Prof. Tomasz
-    Rolski.
+    the University. It has been awarded to Prof. Piotr Biler, Prof. Marek
+    Bożejko and Prof. Tomasz Rolski.
   obraz: /pliki/instytut/warto-wiedziec/ceremonia.png
   obraz_opis: Uroczystość wręczenia Medalu Uniwersytetu, 13 listopada 2026 r.
   obraz_opis_en: University of Wrocław Medal ceremony, 13 November 2026
@@ -108,6 +116,6 @@ medal otrzymał profesor Piotr Biler.
 
 - **2026** prof. [Marek Bożejko](/instytut/warto-wiedziec/marek-bozejko) — [aktualność](/aktualnosci/2026-11-13-medale-uniwersytetu-dla-profesorow-bozejki-i-rolskiego)
 - **2026** prof. [Tomasz Rolski](/instytut/warto-wiedziec/tomasz-rolski) — [aktualność](/aktualnosci/2026-11-13-medale-uniwersytetu-dla-profesorow-bozejki-i-rolskiego)
-- - **2025** prof. [Piotr Biler](/instytut/warto-wiedziec/piotr-biler) — [aktualność](/aktualnosci/2026-12-20-medal-uniwersytetu-wrocławskiego/)
+- **2025** prof. [Piotr Biler](/instytut/warto-wiedziec/piotr-biler) — [aktualność](/aktualnosci/2026-12-20-medal-uniwersytetu-wrocławskiego/)
 
 :::
