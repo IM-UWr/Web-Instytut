@@ -98,7 +98,7 @@ medal otrzymał profesor Piotr Biler.
 
 - [Nota biograficzna prof. Marka Bożejki](/pliki/aktualnosci/marekbozejkonotabiograficzna.pdf) — przygotowana na wręczenie medalu (2026)
 - [Nota biograficzna prof. Tomasza Rolskiego](/pliki/aktualnosci/tomaszrolskinotabiograficzna.pdf) — przygotowana na wręczenie medalu (2026)
--  [Nota biograficzna prof. Piotra Bilera](/pliki/aktualnosci/tomaszrolskinotabiograficzna.pdf) — przygotowana na wręczenie medalu (2025)
+-  [Nota biograficzna prof. Piotra Bilera](/pliki/aktualnosci/piotr-biler-nota-biograficzna-medal-uwr-2025.pdf) — przygotowana na wręczenie medalu (2025)
 :::
 
 ## Laureaci z Instytutu {#laureaci}
@@ -108,5 +108,6 @@ medal otrzymał profesor Piotr Biler.
 
 - **2026** prof. [Marek Bożejko](/instytut/warto-wiedziec/marek-bozejko) — [aktualność](/aktualnosci/2026-11-13-medale-uniwersytetu-dla-profesorow-bozejki-i-rolskiego)
 - **2026** prof. [Tomasz Rolski](/instytut/warto-wiedziec/tomasz-rolski) — [aktualność](/aktualnosci/2026-11-13-medale-uniwersytetu-dla-profesorow-bozejki-i-rolskiego)
+- - **2025** prof. [Piotr Biler](/instytut/warto-wiedziec/piotr-biler) — [aktualność](/aktualnosci/2026-12-20-medal-uniwersytetu-wrocławskiego/)
 
 :::
