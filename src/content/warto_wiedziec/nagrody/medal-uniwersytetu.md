@@ -106,7 +106,7 @@ medal otrzymał profesor Piotr Biler.
 
 - [Nota biograficzna prof. Marka Bożejki](/pliki/aktualnosci/marekbozejkonotabiograficzna.pdf) — przygotowana na wręczenie medalu (2026)
 - [Nota biograficzna prof. Tomasza Rolskiego](/pliki/aktualnosci/tomaszrolskinotabiograficzna.pdf) — przygotowana na wręczenie medalu (2026)
--  [Nota biograficzna prof. Piotra Bilera](/pliki/aktualnosci/piotr-biler-nota-biograficzna-medal-uwr-2025.pdf) — przygotowana na wręczenie medalu (2025)
+- [Nota biograficzna prof. Piotra Bilera](/pliki/aktualnosci/piotr-biler-nota-biograficzna-medal-uwr-2025.pdf) — przygotowana na wręczenie medalu (2025)
 :::
 
 ## Laureaci z Instytutu {#laureaci}
